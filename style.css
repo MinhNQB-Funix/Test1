@@ -1,0 +1,17 @@
+p {
+    color:aqua;
+    text-align: center;
+    font-weight: bold;
+}
+
+div.container {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+div.container > * {
+    border: 1px solid black;
+    width: 50%;
+}
+
